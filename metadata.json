@@ -1,0 +1,6 @@
+{
+  "name": "ShaktiSetu AI",
+  "description": "Intelligent Women's Self-Help Group (Bachat Gat) Management System with AI Assessment, Risk Prediction, Advisory, and Multilingual Chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
